@@ -128,15 +128,15 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - container_tag: x86_64-openwrt-21.02
+          - container_tag: x86_64-21.02.7
             ver: "22.03-"
             pkg_format: ipk
 
-          - container_tag: x86-64-openwrt-24.10
+          - container_tag: x86-64-24.10.8
             ver: "23.05-24.10"
             pkg_format: ipk
 
-          - container_tag: x86-64-openwrt-25.12
+          - container_tag: x86-64-25.12.7
             ver: "25.12+"
             pkg_format: apk
     steps:
